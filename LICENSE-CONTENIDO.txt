@@ -1,0 +1,19 @@
+Licencia del contenido (textos informativos y datos propios)
+
+Aplica a: data/medicamentos.json, data/web.json (textos), el texto del dosier en docs/
+y los textos informativos de index.html.
+
+Copyright (c) 2026 Proyecto Terapias EM
+
+Licencia: Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)
+Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
+Resumen: puedes copiar, redistribuir y adaptar el material para cualquier fin,
+incluso comercial, siempre que reconozcas la autoría ("Proyecto Terapias EM"),
+indiques si has hecho cambios y enlaces a la licencia.
+
+Quedan fuera de esta licencia los contenidos de terceros que la web enlaza o reproduce:
+títulos y resúmenes de PubMed y ClinicalTrials.gov (pertenecen a sus autores y editoriales;
+ver condiciones de la NLM), fichas técnicas de AEMPS/CIMA y EMA, y marcas de medicamentos.
+
+El contenido se ofrece "tal cual", sin garantías. Es informativo, no sustituye la consulta
+médica y está pendiente de revisión por profesionales sanitarios.

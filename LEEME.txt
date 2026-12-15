@@ -12,4 +12,6 @@ Resumen rápido
 4. Programa la ejecución periódica (ver dosier).
 5. Personaliza: data/web.json (título, logo, pie) y assets/personalizar.css (colores, tipos de letra).
 
+LICENCIA: código bajo MIT (archivo LICENSE); contenido propio bajo CC BY 4.0 (LICENSE-CONTENIDO.txt). Titular: Proyecto Terapias EM.
+
 El contenido médico está pendiente de revisión por un profesional sanitario.
