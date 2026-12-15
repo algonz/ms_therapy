@@ -1,0 +1,805 @@
+{
+  "actualizado": "2026-11-24",
+  "revision_medica": null,
+  "aviso": "Ficha elaborada a partir de las fichas técnicas y evaluaciones públicas de la EMA y la AEMPS y de ensayos pivotales publicados. Las indicaciones de la UE de ocrelizumab, siponimod, mitoxantrona, alemtuzumab, ublituximab, diroximel fumarato y tolebrutinib se contrastaron con la EMA/AEMPS el 24/11/2026; el resto, y las cifras de eficacia, están pendientes de revisión por un neurólogo. Verificar siempre con la ficha técnica oficial (AEMPS/EMA).",
+  "tipos_em": {
+    "CIS": "Síndrome clínico aislado (CIS)",
+    "RR": "EM remitente-recurrente (EMRR)",
+    "SP": "EM secundaria progresiva (EMSP)",
+    "PP": "EM primaria progresiva (EMPP)"
+  },
+  "medicamentos": [
+    {
+      "id": "interferon-beta-1a",
+      "nombre": "Interferón beta-1a",
+      "comerciales": "Avonex, Rebif",
+      "busqueda": "interferon beta-1a",
+      "categoria": "Inmunomodulador inyectable",
+      "via": "Inyección (intramuscular semanal o subcutánea 3 veces/semana)",
+      "eficiencia_nivel": "Moderada",
+      "tipos": {
+        "CIS": {
+          "e": "aprobado",
+          "n": "Indicado tras un primer episodio desmielinizante con alto riesgo de EM."
+        },
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación principal."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Beneficio solo en pacientes con brotes; sin efecto claro en progresión pura."
+        },
+        "PP": {
+          "e": "sin_beneficio",
+          "n": "Sin evidencia de beneficio en formas primarias progresivas."
+        }
+      },
+      "eficacia": "Reduce la tasa de brotes en torno a un 30 % en el ensayo de Rebif (PRISMS); el efecto sobre los brotes fue algo menor en el ensayo pivotal de Avonex. Efecto modesto sobre la progresión de discapacidad.",
+      "efectos_adversos": "Síndrome pseudogripal, reacciones en el lugar de inyección, elevación de transaminasas, alteraciones hematológicas leves, posible empeoramiento de depresión. Pueden aparecer anticuerpos neutralizantes.",
+      "precauciones": "Control analítico periódico (hemograma, hepático, tiroideo). Considerado de los más seguros; usado en algunos casos durante el embarazo bajo supervisión médica.",
+      "ema": [
+        {
+          "n": "Avonex",
+          "s": "avonex"
+        },
+        {
+          "n": "Rebif",
+          "s": "rebif"
+        }
+      ],
+      "cima_nombre": "Avonex",
+      "grupo": "modificador"
+    },
+    {
+      "id": "interferon-beta-1b",
+      "nombre": "Interferón beta-1b",
+      "comerciales": "Betaferon, Extavia",
+      "busqueda": "interferon beta-1b",
+      "categoria": "Inmunomodulador inyectable",
+      "via": "Inyección subcutánea en días alternos",
+      "eficiencia_nivel": "Moderada",
+      "tipos": {
+        "CIS": {
+          "e": "aprobado",
+          "n": "Indicado tras un primer episodio con alto riesgo de EM."
+        },
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación principal."
+        },
+        "SP": {
+          "e": "aprobado",
+          "n": "En EMSP con enfermedad activa (brotes)."
+        },
+        "PP": {
+          "e": "sin_beneficio",
+          "n": "No estudiado específicamente con beneficio demostrado."
+        }
+      },
+      "eficacia": "Reducción de brotes de aproximadamente un tercio frente a placebo en EMRR; en EMSP activa retrasó la progresión en parte de los ensayos europeos.",
+      "efectos_adversos": "Síndrome pseudogripal, reacciones y posible necrosis en el punto de inyección, alteraciones analíticas, depresión.",
+      "precauciones": "Rotación de zonas de inyección; control analítico.",
+      "ema": [
+        {
+          "n": "Betaferon",
+          "s": "betaferon"
+        },
+        {
+          "n": "Extavia",
+          "s": "extavia"
+        }
+      ],
+      "cima_nombre": "Betaferon",
+      "grupo": "modificador"
+    },
+    {
+      "id": "peginterferon-beta-1a",
+      "nombre": "Peginterferón beta-1a",
+      "comerciales": "Plegridy",
+      "busqueda": "peginterferon beta-1a",
+      "categoria": "Inmunomodulador inyectable",
+      "via": "Inyección subcutánea o intramuscular cada 2 semanas",
+      "eficiencia_nivel": "Moderada",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación principal."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación específica."
+        },
+        "PP": {
+          "e": "sin_beneficio",
+          "n": "No indicado."
+        }
+      },
+      "eficacia": "Reducción de brotes en torno al 36 % frente a placebo (ensayo ADVANCE) con una pauta más cómoda que otros interferones.",
+      "efectos_adversos": "Similares a otros interferones: síntomas pseudogripales, reacciones locales, alteraciones analíticas.",
+      "precauciones": "Control analítico periódico.",
+      "ema": [
+        {
+          "n": "Plegridy",
+          "s": "plegridy"
+        }
+      ],
+      "cima_nombre": "Plegridy",
+      "grupo": "modificador"
+    },
+    {
+      "id": "acetato-glatiramero",
+      "nombre": "Acetato de glatirámero",
+      "comerciales": "Copaxone y genéricos",
+      "busqueda": "glatiramer acetate",
+      "categoria": "Inmunomodulador inyectable",
+      "via": "Inyección subcutánea diaria o 3 veces/semana",
+      "eficiencia_nivel": "Moderada",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación principal."
+        },
+        "SP": {
+          "e": "sin_beneficio",
+          "n": "Sin evidencia de beneficio en progresión."
+        },
+        "PP": {
+          "e": "sin_beneficio",
+          "n": "El ensayo PROMiSe no mostró beneficio en EMPP."
+        }
+      },
+      "eficacia": "Reduce los brotes en torno a un 30 %; perfil de seguridad muy bien establecido a largo plazo.",
+      "efectos_adversos": "Reacciones en el punto de inyección, lipoatrofia, reacción inmediata post-inyección (rubor, opresión torácica) ocasional.",
+      "precauciones": "No requiere monitorización analítica intensa. Opción frecuente cuando se planea embarazo.",
+      "cima_nombre": "Copaxone",
+      "grupo": "modificador"
+    },
+    {
+      "id": "teriflunomida",
+      "nombre": "Teriflunomida",
+      "comerciales": "Aubagio y genéricos",
+      "busqueda": "teriflunomide",
+      "categoria": "Inmunomodulador oral",
+      "via": "Oral, 1 comprimido diario",
+      "eficiencia_nivel": "Moderada",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación principal."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        },
+        "PP": {
+          "e": "sin_beneficio",
+          "n": "No demostró beneficio en EMPP."
+        }
+      },
+      "eficacia": "Reducción de brotes en torno a un 30 % frente a placebo.",
+      "efectos_adversos": "Elevación de transaminasas (riesgo hepático), adelgazamiento del cabello, diarrea, náuseas, hipertensión, neuropatía periférica.",
+      "precauciones": "Teratogénico: contraindicado en embarazo y requiere procedimiento de eliminación acelerada antes de planificarlo. Control hepático periódico.",
+      "ema": [
+        {
+          "n": "Aubagio",
+          "s": "aubagio"
+        }
+      ],
+      "cima_nombre": "Aubagio",
+      "grupo": "modificador"
+    },
+    {
+      "id": "dimetilfumarato",
+      "nombre": "Dimetilfumarato",
+      "comerciales": "Tecfidera y genéricos",
+      "busqueda": "dimethyl fumarate",
+      "categoria": "Inmunomodulador oral",
+      "via": "Oral, 2 veces al día",
+      "eficiencia_nivel": "Moderada-alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación principal."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación específica."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En DEFINE/CONFIRM redujo los brotes alrededor de un 50 % frente a placebo.",
+      "efectos_adversos": "Rubefacción y molestias gastrointestinales (sobre todo al inicio), linfopenia, elevación de transaminasas. Casos raros de leucoencefalopatía multifocal progresiva (LMP) asociados a linfopenia prolongada.",
+      "precauciones": "Hemograma periódico; suspender si linfopenia grave y mantenida.",
+      "ema": [
+        {
+          "n": "Tecfidera",
+          "s": "tecfidera"
+        }
+      ],
+      "cima_nombre": "Tecfidera",
+      "grupo": "modificador"
+    },
+    {
+      "id": "diroximel-fumarato",
+      "nombre": "Diroximel fumarato",
+      "comerciales": "Vumerity",
+      "busqueda": "diroximel fumarate",
+      "categoria": "Inmunomodulador oral",
+      "via": "Oral, 2 veces al día",
+      "eficiencia_nivel": "Moderada-alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Autorizado en la UE (noviembre de 2021) para adultos con EM remitente-recurrente."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "Se autorizó por bioequivalencia con dimetilfumarato, con mejor tolerabilidad gastrointestinal.",
+      "efectos_adversos": "Similares al dimetilfumarato, con menos molestias digestivas; linfopenia.",
+      "precauciones": "Hemograma periódico.",
+      "ema": [
+        {
+          "n": "Vumerity",
+          "s": "vumerity"
+        }
+      ],
+      "cima_nombre": "Vumerity",
+      "grupo": "modificador"
+    },
+    {
+      "id": "fingolimod",
+      "nombre": "Fingolimod",
+      "comerciales": "Gilenya y genéricos",
+      "busqueda": "fingolimod",
+      "categoria": "Modulador de receptores S1P",
+      "via": "Oral, 1 cápsula diaria",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "En EMRR muy activa (según indicación UE)."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Uso en EMSP con actividad inflamatoria; no es su indicación formal."
+        },
+        "PP": {
+          "e": "sin_beneficio",
+          "n": "El ensayo INFORMS no mostró beneficio en EMPP."
+        }
+      },
+      "eficacia": "En FREEDOMS redujo los brotes en torno a un 54 % frente a placebo y frenó la progresión de discapacidad.",
+      "efectos_adversos": "Bradicardia y bloqueo en la primera dosis, edema macular, elevación hepática, infecciones (herpes), linfopenia. Rebote de actividad al suspender.",
+      "precauciones": "Observación cardiaca tras la primera dosis, control oftalmológico, vigilancia de infecciones. Teratogénico.",
+      "ema": [
+        {
+          "n": "Gilenya",
+          "s": "gilenya"
+        }
+      ],
+      "cima_nombre": "Gilenya",
+      "grupo": "modificador"
+    },
+    {
+      "id": "siponimod",
+      "nombre": "Siponimod",
+      "comerciales": "Mayzent",
+      "busqueda": "siponimod",
+      "categoria": "Modulador de receptores S1P",
+      "via": "Oral, 1 comprimido diario",
+      "eficiencia_nivel": "Moderada-alta",
+      "tipos": {
+        "RR": {
+          "e": "off_label",
+          "n": "En la UE solo está autorizado para EMSP con enfermedad activa. Su ficha estadounidense incluye formas recurrentes, pero no la europea."
+        },
+        "SP": {
+          "e": "aprobado",
+          "n": "Autorizado en la UE para adultos con EMSP con enfermedad activa (brotes o actividad en RM). Primer fármaco con evidencia específica en EMSP."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En el ensayo EXPAND redujo en torno a un 21 % el riesgo de progresión de discapacidad confirmada a 3 meses frente a placebo.",
+      "efectos_adversos": "Bradicardia, edema macular, elevación hepática, infecciones, hipertensión.",
+      "precauciones": "Genotipado CYP2C9 antes de iniciar; control cardiaco y oftalmológico.",
+      "ema": [
+        {
+          "n": "Mayzent",
+          "s": "mayzent"
+        }
+      ],
+      "cima_nombre": "Mayzent",
+      "grupo": "modificador"
+    },
+    {
+      "id": "ozanimod",
+      "nombre": "Ozanimod",
+      "comerciales": "Zeposia",
+      "busqueda": "ozanimod",
+      "categoria": "Modulador de receptores S1P",
+      "via": "Oral, 1 cápsula diaria",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "EM remitente-recurrente con enfermedad activa."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación específica."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "Redujo los brotes frente a interferón beta-1a intramuscular en los ensayos SUNBEAM y RADIANCE.",
+      "efectos_adversos": "Infecciones, elevación hepática, hipertensión; menor impacto cardiaco inicial que fingolimod (escalada de dosis).",
+      "precauciones": "Escalada gradual de dosis; control hepático y cardiovascular.",
+      "ema": [
+        {
+          "n": "Zeposia",
+          "s": "zeposia"
+        }
+      ],
+      "cima_nombre": "Zeposia",
+      "grupo": "modificador"
+    },
+    {
+      "id": "ponesimod",
+      "nombre": "Ponesimod",
+      "comerciales": "Ponvory",
+      "busqueda": "ponesimod",
+      "categoria": "Modulador de receptores S1P",
+      "via": "Oral, 1 comprimido diario",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "EM remitente-recurrente con enfermedad activa."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación específica."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En el ensayo OPTIMUM redujo los brotes frente a teriflunomida.",
+      "efectos_adversos": "Infecciones respiratorias, elevación hepática, hipertensión, bradicardia.",
+      "precauciones": "Escalada de dosis; control hepático, cardiaco y oftalmológico.",
+      "ema": [
+        {
+          "n": "Ponvory",
+          "s": "ponvory"
+        }
+      ],
+      "cima_nombre": "Ponvory",
+      "grupo": "modificador"
+    },
+    {
+      "id": "cladribina-oral",
+      "nombre": "Cladribina oral",
+      "comerciales": "Mavenclad",
+      "busqueda": "cladribine",
+      "categoria": "Inmunosupresor selectivo (terapia de reconstitución)",
+      "via": "Oral, 2 ciclos cortos en 2 años",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "En EMRR de alta actividad."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Podría considerarse en SP con actividad, sin indicación específica."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En CLARITY redujo los brotes en torno a un 58 % frente a placebo. Efecto mantenido tras los dos ciclos iniciales.",
+      "efectos_adversos": "Linfopenia, infecciones (herpes zóster), posible mayor riesgo de ciertos tumores (necesita seguimiento), teratogénico.",
+      "precauciones": "Descartar infecciones latentes y cribado oncológico previo; anticoncepción; hemograma periódico.",
+      "ema": [
+        {
+          "n": "Mavenclad",
+          "s": "mavenclad"
+        }
+      ],
+      "cima_nombre": "Mavenclad",
+      "grupo": "modificador"
+    },
+    {
+      "id": "natalizumab",
+      "nombre": "Natalizumab",
+      "comerciales": "Tysabri y biosimilares",
+      "busqueda": "natalizumab",
+      "categoria": "Anticuerpo monoclonal anti-integrina",
+      "via": "Intravenoso (o subcutáneo según autorización) cada 4 semanas, a veces espaciado",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "En EMRR muy activa."
+        },
+        "SP": {
+          "e": "sin_beneficio",
+          "n": "El ensayo ASCEND no cumplió su variable principal de progresión en EMSP."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En AFFIRM redujo los brotes en torno a un 68 % y la progresión de discapacidad aproximadamente un 42 % frente a placebo.",
+      "efectos_adversos": "Riesgo de LMP, que aumenta con anticuerpos anti-JCV positivos, duración del tratamiento y uso previo de inmunosupresores. Reacciones a la infusión, hepatotoxicidad, rebote al suspender.",
+      "precauciones": "Determinación de anticuerpos anti-JCV y estratificación periódica del riesgo de LMP; RM de vigilancia.",
+      "ema": [
+        {
+          "n": "Tysabri",
+          "s": "tysabri"
+        }
+      ],
+      "cima_nombre": "Tysabri",
+      "grupo": "modificador"
+    },
+    {
+      "id": "ocrelizumab",
+      "nombre": "Ocrelizumab",
+      "comerciales": "Ocrevus",
+      "busqueda": "ocrelizumab",
+      "categoria": "Anticuerpo monoclonal anti-CD20",
+      "via": "Intravenoso cada 6 meses, o subcutáneo (autorizado en la UE desde junio de 2024)",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "EM remitente-recurrente con enfermedad activa."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Sin indicación específica en EMSP; se usa en SP activa."
+        },
+        "PP": {
+          "e": "aprobado",
+          "n": "Primer fármaco aprobado en EMPP (UE: formas precoces con actividad inflamatoria en RM)."
+        }
+      },
+      "eficacia": "En OPERA I/II redujo los brotes en torno a un 46-47 % frente a interferón beta-1a. En ORATORIO (EMPP) redujo la progresión de discapacidad confirmada a 12 semanas en torno a un 24 %.",
+      "efectos_adversos": "Reacciones a la infusión, infecciones (respiratorias, herpes), hipogammaglobulinemia con uso prolongado, respuesta vacunal reducida. Vigilancia de neoplasias.",
+      "precauciones": "Cribado de hepatitis B y otras infecciones antes de iniciar; revisar vacunas previamente; niveles de inmunoglobulinas.",
+      "ema": [
+        {
+          "n": "Ocrevus",
+          "s": "ocrevus"
+        }
+      ],
+      "cima_nombre": "Ocrevus",
+      "grupo": "modificador"
+    },
+    {
+      "id": "ofatumumab",
+      "nombre": "Ofatumumab",
+      "comerciales": "Kesimpta",
+      "busqueda": "ofatumumab",
+      "categoria": "Anticuerpo monoclonal anti-CD20",
+      "via": "Subcutáneo mensual (autoadministrado)",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "EM remitente-recurrente con enfermedad activa."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Sin indicación específica; uso en SP activa."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En ASCLEPIOS I/II la tasa de brotes fue aproximadamente la mitad que con teriflunomida.",
+      "efectos_adversos": "Reacciones sistémicas tras la primera dosis, infecciones, hipogammaglobulinemia.",
+      "precauciones": "Cribado de hepatitis B; revisión del calendario vacunal.",
+      "ema": [
+        {
+          "n": "Kesimpta",
+          "s": "kesimpta"
+        }
+      ],
+      "cima_nombre": "Kesimpta",
+      "grupo": "modificador"
+    },
+    {
+      "id": "tolebrutinib",
+      "nombre": "Tolebrutinib",
+      "comerciales": "Cenrifki",
+      "busqueda": "tolebrutinib",
+      "categoria": "Inhibidor de BTK",
+      "via": "Oral, 1 comprimido diario con comida",
+      "eficiencia_nivel": "Moderada (primer fármaco dirigido a la progresión sin brotes)",
+      "tipos": {
+        "RR": {
+          "e": "sin_datos",
+          "n": "No autorizado en formas remitentes-recurrentes."
+        },
+        "SP": {
+          "e": "aprobado",
+          "n": "Autorizado en la UE (junio de 2026) para adultos con EM secundaria progresiva sin brotes en los últimos 2 años (EMSP no activa)."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "No autorizado en EM primaria progresiva."
+        }
+      },
+      "eficacia": "En el ensayo HERCULES (EMSP sin brotes) redujo el riesgo de progresión de discapacidad confirmada a 6 meses en torno a un 31 % frente a placebo (dato a confirmar con la ficha de la EMA).",
+      "efectos_adversos": "El principal riesgo es la lesión hepática, sobre todo en los primeros meses. Efectos frecuentes: infecciones respiratorias altas y COVID-19; la COVID-19 con neumonía fue el efecto grave más frecuente. Medicamento sometido a seguimiento adicional por la EMA.",
+      "precauciones": "Análisis de función hepática antes de empezar y de forma regular durante el tratamiento (pauta exacta en la ficha técnica). No debe usarse con insuficiencia hepática moderada o grave ni con inmunosupresión grave. Incluye tarjeta de alerta para el paciente y material para prescriptores.",
+      "ema": [
+        {
+          "n": "Cenrifki",
+          "s": "cenrifki"
+        }
+      ],
+      "cima_nombre": "Cenrifki",
+      "grupo": "modificador"
+    },
+    {
+      "id": "ublituximab",
+      "nombre": "Ublituximab",
+      "comerciales": "Briumvi",
+      "busqueda": "ublituximab",
+      "categoria": "Anticuerpo monoclonal anti-CD20",
+      "via": "Intravenoso (dosis de inicio y mantenimiento cada 6 meses)",
+      "eficiencia_nivel": "Alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Autorizado en la UE (mayo de 2023) para adultos con EM remitente-recurrente con enfermedad activa. Comprobar su comercialización en España en CIMA."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En ULTIMATE I/II redujo los brotes frente a teriflunomida.",
+      "efectos_adversos": "Reacciones a la infusión, infecciones, hipogammaglobulinemia.",
+      "precauciones": "Cribado de hepatitis B; control de inmunoglobulinas.",
+      "ema": [
+        {
+          "n": "Briumvi",
+          "s": "briumvi"
+        }
+      ],
+      "cima_nombre": "Briumvi",
+      "grupo": "modificador"
+    },
+    {
+      "id": "rituximab",
+      "nombre": "Rituximab",
+      "comerciales": "MabThera, Rixathon y biosimilares",
+      "busqueda": "rituximab",
+      "categoria": "Anticuerpo monoclonal anti-CD20 (uso fuera de ficha técnica)",
+      "via": "Intravenoso, pauta cada 6 meses habitual",
+      "eficiencia_nivel": "Alta (evidencia más limitada)",
+      "tipos": {
+        "RR": {
+          "e": "off_label",
+          "n": "Uso frecuente fuera de indicación; hay ensayos y abundantes estudios observacionales."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Uso puntual en SP con actividad."
+        },
+        "PP": {
+          "e": "off_label",
+          "n": "El ensayo OLYMPUS no alcanzó la variable principal, con posible beneficio en subgrupos jóvenes y con actividad."
+        }
+      },
+      "eficacia": "En EMRR ensayos nórdicos mostraron reducción marcada de lesiones y brotes frente a comparadores activos. Coste muy inferior al de otros anti-CD20.",
+      "efectos_adversos": "Reacciones a la infusión, infecciones, hipogammaglobulinemia, neutropenia tardía.",
+      "precauciones": "Cribado de hepatitis B; control de inmunoglobulinas. Requiere autorización de uso fuera de indicación en el centro.",
+      "ema": [
+        {
+          "n": "MabThera",
+          "s": "mabthera"
+        }
+      ],
+      "cima_nombre": "MabThera",
+      "grupo": "modificador"
+    },
+    {
+      "id": "alemtuzumab",
+      "nombre": "Alemtuzumab",
+      "comerciales": "Lemtrada",
+      "busqueda": "alemtuzumab",
+      "categoria": "Anticuerpo monoclonal (terapia de reconstitución)",
+      "via": "Intravenoso, 2 ciclos con 12 meses de diferencia",
+      "eficiencia_nivel": "Muy alta",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "UE: EMRR con enfermedad activa definida por criterios clínicos o de imagen, con restricciones estrictas de uso y varias contraindicaciones (cardiovasculares, autoinmunes, etc.). Solo en hospitales con medios para tratar reacciones graves."
+        },
+        "SP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin indicación."
+        }
+      },
+      "eficacia": "En CARE-MS superó a interferón beta-1a subcutáneo en reducción de brotes, con efecto duradero en una parte de los pacientes tras solo dos ciclos.",
+      "efectos_adversos": "Autoinmunidad secundaria (sobre todo tiroidea, también trombocitopenia inmune y enfermedad renal), reacciones a la infusión, infecciones, riesgo de ictus y otros eventos graves peri-infusión.",
+      "precauciones": "Seguimiento mensual con analíticas durante al menos 4 años tras el último ciclo; indicado en centros con experiencia.",
+      "ema": [
+        {
+          "n": "Lemtrada",
+          "s": "lemtrada"
+        }
+      ],
+      "cima_nombre": "Lemtrada",
+      "grupo": "modificador"
+    },
+    {
+      "id": "mitoxantrona",
+      "nombre": "Mitoxantrona",
+      "comerciales": "Novantrone y genéricos",
+      "busqueda": "mitoxantrone",
+      "categoria": "Quimioterápico inmunosupresor",
+      "via": "Intravenoso, ciclos trimestrales con dosis acumulada limitada",
+      "eficiencia_nivel": "Alta (uso limitado por toxicidad)",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Indicación UE: EM recidivante altamente activa asociada a una evolución rápida de la discapacidad, cuando no hay alternativas."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "No figura expresamente en la indicación de la UE (que habla de EM recidivante). Se ha usado en EMSP con brotes y deterioro rápido; en EE. UU. su ficha sí incluye la forma secundaria progresiva."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Sin evidencia sólida."
+        }
+      },
+      "eficacia": "Redujo brotes y progresión en EM muy activa; hoy se reserva a casos sin otras opciones.",
+      "efectos_adversos": "Cardiotoxicidad dependiente de la dosis acumulada, leucemia secundaria, náuseas, alopecia, amenorrea.",
+      "precauciones": "Evaluación cardiaca previa y durante el tratamiento; límite de dosis acumulada de por vida.",
+      "cima_nombre": "Novantrone",
+      "cima_ft": "https://cima.aemps.es/cima/dochtml/ft/57408/FT_57408.html",
+      "grupo": "modificador"
+    },
+    {
+      "id": "tph-autologo",
+      "nombre": "Trasplante autólogo de progenitores hematopoyéticos (TPH)",
+      "comerciales": "No es un fármaco comercial",
+      "busqueda": "autologous hematopoietic stem cell transplantation",
+      "categoria": "Procedimiento de alta intensidad",
+      "via": "Hospitalización especializada",
+      "eficiencia_nivel": "Muy alta en casos seleccionados",
+      "tipos": {
+        "RR": {
+          "e": "off_label",
+          "n": "En EMRR muy activa tras fallo de terapias de alta eficacia, en centros con programa específico. Ensayos aleatorizados (p. ej. MIST, RAM-MS) sugieren mayor control de actividad que terapias disponibles."
+        },
+        "SP": {
+          "e": "off_label",
+          "n": "Solo en SP con actividad inflamatoria marcada y discapacidad moderada; evidencia limitada."
+        },
+        "PP": {
+          "e": "sin_datos",
+          "n": "Evidencia insuficiente."
+        }
+      },
+      "eficacia": "Puede inducir remisiones prolongadas sin tratamiento posterior en una parte de los pacientes con EM inflamatoria muy activa y poca discapacidad establecida.",
+      "efectos_adversos": "Quimioterapia de acondicionamiento: infecciones graves, infertilidad, riesgo de mortalidad relacionada con el procedimiento (bajo en centros experimentados), autoinmunidad tardía.",
+      "precauciones": "Selección muy estricta del paciente; solo en centros acreditados.",
+      "grupo": "modificador"
+    },
+    {
+      "id": "fampridina",
+      "nombre": "Fampridina (dalfampridina)",
+      "comerciales": "Fampyra",
+      "busqueda": "fampridine",
+      "categoria": "Tratamiento sintomático (marcha)",
+      "via": "Oral, 2 veces al día",
+      "eficiencia_nivel": "Sintomática",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Mejora de la marcha en pacientes con discapacidad (EDSS 4-7)."
+        },
+        "SP": {
+          "e": "aprobado",
+          "n": "Mejora de la marcha en pacientes con discapacidad."
+        },
+        "PP": {
+          "e": "aprobado",
+          "n": "Mejora de la marcha en pacientes con discapacidad."
+        }
+      },
+      "eficacia": "Mejora la velocidad de la marcha en una proporción de pacientes (respondedores). No modifica el curso de la enfermedad.",
+      "efectos_adversos": "Riesgo de convulsiones a dosis altas o con insuficiencia renal, mareo, insomnio, infecciones urinarias.",
+      "precauciones": "Contraindicado con epilepsia o insuficiencia renal moderada-grave; se evalúa respuesta a las 2 semanas.",
+      "ema": [
+        {
+          "n": "Fampyra",
+          "s": "fampyra"
+        }
+      ],
+      "cima_nombre": "Fampyra",
+      "grupo": "sintomatico",
+      "sintomas": [
+        "marcha"
+      ]
+    },
+    {
+      "id": "nabiximoles",
+      "nombre": "Nabiximoles (THC/CBD)",
+      "comerciales": "Sativex",
+      "busqueda": "nabiximols",
+      "categoria": "Tratamiento sintomático (espasticidad)",
+      "via": "Espray bucal",
+      "eficiencia_nivel": "Sintomática",
+      "tipos": {
+        "RR": {
+          "e": "aprobado",
+          "n": "Espasticidad moderada-grave que no responde a otros tratamientos."
+        },
+        "SP": {
+          "e": "aprobado",
+          "n": "Espasticidad moderada-grave que no responde a otros tratamientos."
+        },
+        "PP": {
+          "e": "aprobado",
+          "n": "Espasticidad moderada-grave que no responde a otros tratamientos."
+        }
+      },
+      "eficacia": "Reducción de la espasticidad en pacientes respondedores. Se mantiene solo si hay mejoría clara en las primeras semanas.",
+      "efectos_adversos": "Mareo, somnolencia, fatiga, boca seca, alteraciones cognitivas.",
+      "precauciones": "Precaución con conducción y con antecedentes psiquiátricos.",
+      "cima_nombre": "Sativex",
+      "grupo": "sintomatico",
+      "sintomas": [
+        "espasticidad"
+      ]
+    }
+  ],
+  "sintomas_em": {
+    "marcha": "Dificultad para caminar",
+    "espasticidad": "Espasticidad",
+    "fatiga": "Fatiga",
+    "vejiga": "Problemas de vejiga",
+    "dolor": "Dolor",
+    "temblor": "Temblor",
+    "animo": "Depresión y estado de ánimo",
+    "cognicion": "Problemas cognitivos",
+    "sexualidad": "Disfunción sexual",
+    "intestino": "Problemas intestinales"
+  }
+}

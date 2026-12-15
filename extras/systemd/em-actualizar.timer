@@ -1,0 +1,11 @@
+# SIN PROBAR. Activar con: systemctl enable --now em-actualizar.timer
+[Unit]
+Description=Actualización quincenal de datos de EM
+
+[Timer]
+OnCalendar=*-*-01,15 03:00:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

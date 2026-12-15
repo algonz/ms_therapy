@@ -1,0 +1,211 @@
+/* =====================================================================
+   ESTILO BASE · Terapias y estudios en esclerosis múltiple
+   ---------------------------------------------------------------------
+   Para adaptar el aspecto NO edites este archivo: crea tus cambios en
+   assets/personalizar.css (se carga después y no se pierde al actualizar).
+   Casi todo se ajusta cambiando las variables de este primer bloque.
+   ===================================================================== */
+
+:root{
+  /* --- Tipografía ------------------------------------------------- */
+  /* Texto de lectura: serif con buena legibilidad (fuentes del sistema, sin servicios externos). */
+  --fuente-texto:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+  /* Controles, pestañas, etiquetas: sans humanista. */
+  --fuente-interfaz:Seravek,"Gill Sans Nova",Ubuntu,Calibri,"Segoe UI","DejaVu Sans",system-ui,sans-serif;
+  --tamano-base:1.125rem;          /* 18 px: cómodo para personas con fatiga visual */
+  --interlineado:1.65;
+
+  /* --- Colores principales ---------------------------------------- */
+  --color-fondo:#eef3f2;           /* fondo de la página */
+  --color-superficie:#ffffff;      /* paneles y fichas */
+  --color-superficie-suave:#e4ecea;/* pestañas inactivas, cabeceras de tabla */
+  --color-texto:#17303a;
+  --color-texto-suave:#4a5f68;
+  --color-borde:#c9d6d3;
+  --color-primario:#0b6e75;        /* botones, enlaces, pestaña activa, selector de tipo */
+  --color-primario-oscuro:#084f55;
+  --color-primario-claro:#dcefee;
+  --color-sobre-primario:#ffffff;  /* texto sobre el color primario */
+  --color-foco:#f0a500;            /* anillo de foco del teclado */
+
+  /* --- Situación del medicamento (se usan siempre con símbolo + texto) --- */
+  --color-aprobado:#17653a;   --fondo-aprobado:#e0f2e7;
+  --color-fuera:#7d4e06;      --fondo-fuera:#fbecc9;
+  --color-sin-beneficio:#9c2626; --fondo-sin-beneficio:#fadfdc;
+  --color-sin-datos:#4d5b64;  --fondo-sin-datos:#e6ecee;
+  --color-aviso-texto:#5a3b00; --fondo-aviso:#fff3d4; --borde-aviso:#d9a017;
+
+  /* --- Forma y espacio --------------------------------------------- */
+  --ancho-maximo:1080px;
+  --radio-panel:12px;
+  --radio-control:8px;
+  --espacio:1rem;
+}
+
+/* Modo oscuro automático (según el sistema del visitante). Elimina este bloque si no lo quieres. */
+@media (prefers-color-scheme:dark){
+  :root{
+    --color-fondo:#0e1c21;
+    --color-superficie:#15272e;
+    --color-superficie-suave:#1d343c;
+    --color-texto:#e3eef0;
+    --color-texto-suave:#a5b9bf;
+    --color-borde:#2f4850;
+    --color-primario:#5cc1c8;
+    --color-primario-oscuro:#8bd6db;
+    --color-primario-claro:#173b41;
+    --color-sobre-primario:#08262a;
+    --color-aprobado:#7fd8a1;   --fondo-aprobado:#17382a;
+    --color-fuera:#f0c566;      --fondo-fuera:#3b2f12;
+    --color-sin-beneficio:#f4a3a0; --fondo-sin-beneficio:#432120;
+    --color-sin-datos:#b6c5cb;  --fondo-sin-datos:#243840;
+    --color-aviso-texto:#f6dfa3; --fondo-aviso:#3a2f12; --borde-aviso:#c99a2e;
+  }
+}
+
+/* ===================== Base ===================== */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-fondo);color:var(--color-texto);
+  font:var(--tamano-base)/var(--interlineado) var(--fuente-texto)}
+a{color:var(--color-primario);text-underline-offset:.15em}
+a:hover{color:var(--color-primario-oscuro)}
+:focus-visible{outline:3px solid var(--color-foco);outline-offset:2px;border-radius:3px}
+.envoltorio{max-width:var(--ancho-maximo);margin:0 auto;padding:0 var(--espacio)}
+.solo-lectura{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.saltar{position:absolute;left:-999px;top:0;background:var(--color-primario);color:var(--color-sobre-primario);padding:.6rem 1rem;z-index:10;font-family:var(--fuente-interfaz)}
+.saltar:focus{left:0}
+
+/* ===================== Cabecera ===================== */
+.cabecera{padding:2.2rem 0 1.4rem}
+.marca{display:flex;align-items:center;gap:.9rem;margin-bottom:1.1rem;font:600 1rem/1.3 var(--fuente-interfaz)}
+.marca[hidden]{display:none}
+.marca a{display:flex;align-items:center;gap:.9rem;color:var(--color-texto);text-decoration:none}
+.marca img{display:block;max-height:56px;width:auto;max-width:220px}
+.cabecera h1{margin:0;max-width:22ch;font:700 clamp(2rem,5.2vw,3.1rem)/1.08 var(--fuente-texto);letter-spacing:-.015em}
+.subtitulo{margin:.8rem 0 0;max-width:62ch;color:var(--color-texto-suave)}
+.fecha{margin:.35rem 0 0;font:.9rem var(--fuente-interfaz);color:var(--color-texto-suave)}
+
+/* ===================== Aviso ===================== */
+.aviso{margin:0 0 1.5rem;padding:.8rem 1.1rem;background:var(--fondo-aviso);color:var(--color-aviso-texto);
+  border-left:5px solid var(--borde-aviso);border-radius:0 var(--radio-control) var(--radio-control) 0;font-size:.97rem;max-width:80ch}
+.aviso strong{font-family:var(--fuente-interfaz)}
+
+/* ===================== Selector del tipo de EM ===================== */
+.selector-tipo{margin:0 0 1.8rem}
+.selector-tipo h2{margin:0 0 .15rem;font:700 1.35rem/1.3 var(--fuente-texto)}
+.selector-tipo .ayuda{margin:0 0 .8rem;font:.93rem var(--fuente-interfaz);color:var(--color-texto-suave)}
+.tipos{display:grid;grid-template-columns:repeat(5,1fr);gap:.6rem}
+.tipo-btn{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem;min-height:4.2rem;padding:.7rem .9rem;text-align:left;
+  background:var(--color-superficie);color:var(--color-texto);border:2px solid var(--color-borde);border-radius:var(--radio-control);cursor:pointer;font-family:var(--fuente-interfaz)}
+.tipo-btn:hover{border-color:var(--color-primario)}
+.tipo-btn .sigla{font-weight:700;font-size:1.35rem;line-height:1.15}
+.tipo-btn .nombre{font-size:.84rem;line-height:1.25;color:var(--color-texto-suave)}
+.tipo-btn[aria-pressed=true]{background:var(--color-primario);border-color:var(--color-primario);color:var(--color-sobre-primario)}
+.tipo-btn[aria-pressed=true] .nombre{color:inherit;opacity:.92}
+
+/* ===================== Carpeta con pestañas ===================== */
+.pestanas{display:flex;flex-wrap:wrap;gap:.3rem;margin:0;padding:0 .3rem;position:relative;z-index:1}
+.pestana{display:flex;align-items:baseline;gap:.55rem;padding:.7rem 1.15rem .65rem;margin:0;
+  background:var(--color-superficie-suave);color:var(--color-texto-suave);
+  border:1px solid var(--color-borde);border-bottom:0;border-radius:var(--radio-panel) var(--radio-panel) 0 0;
+  font:600 1rem/1.2 var(--fuente-interfaz);cursor:pointer}
+.pestana:hover{color:var(--color-texto)}
+.pestana .n{font-weight:500;font-size:.85rem;opacity:.85}
+.pestana[aria-selected=true]{background:var(--color-superficie);color:var(--color-primario);border-top:4px solid var(--color-primario);
+  padding-top:calc(.7rem - 3px);margin-bottom:-1px;font-weight:700}
+.cuerpo{background:var(--color-superficie);border:1px solid var(--color-borde);border-radius:var(--radio-panel);padding:1.3rem 1.3rem 1.5rem;margin-bottom:2rem}
+.pestanas + .cuerpo{border-top-left-radius:0}
+.intro{margin:0 0 1.1rem;max-width:68ch;color:var(--color-texto-suave)}
+
+/* ===================== Filtros ===================== */
+.filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.9rem;margin:0 0 1rem;padding-bottom:1.1rem;border-bottom:1px solid var(--color-borde)}
+.filtros label{display:block;margin:0 0 .25rem;font:600 .88rem var(--fuente-interfaz);color:var(--color-texto)}
+.filtros select,.filtros input[type=search]{width:100%;min-height:2.6rem;padding:.5rem .65rem;background:var(--color-fondo);color:var(--color-texto);
+  border:1px solid var(--color-borde);border-radius:var(--radio-control);font:1rem var(--fuente-interfaz)}
+.barra{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin:0 0 1rem;font:.93rem var(--fuente-interfaz);color:var(--color-texto-suave)}
+.idioma{display:inline-flex}
+.idioma button{padding:.45rem .9rem;background:var(--color-superficie);color:var(--color-primario);border:1px solid var(--color-primario);cursor:pointer;font:600 .9rem var(--fuente-interfaz)}
+.idioma button:first-child{border-radius:var(--radio-control) 0 0 var(--radio-control)}
+.idioma button:last-child{border-radius:0 var(--radio-control) var(--radio-control) 0;border-left:0}
+.idioma button[aria-pressed=true]{background:var(--color-primario);color:var(--color-sobre-primario)}
+
+/* ===================== Fichas de tratamiento ===================== */
+.ficha{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:.4rem 1.8rem;padding:1.4rem 0;border-top:1px solid var(--color-borde)}
+.ficha:first-child{border-top:0;padding-top:.3rem}
+.ficha-cab h3{margin:0;font:700 1.4rem/1.2 var(--fuente-texto);color:var(--color-texto)}
+.ficha-cab .marcas{margin:.15rem 0 .5rem;font:600 .98rem var(--fuente-interfaz);color:var(--color-primario)}
+.ficha-cab .dato{margin:.2rem 0;font:.9rem/1.4 var(--fuente-interfaz);color:var(--color-texto-suave)}
+.ficha-cab .dato b{color:var(--color-texto);font-weight:600}
+.acciones{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 0}
+.boton{display:inline-block;padding:.5rem .95rem;background:var(--color-primario);color:var(--color-sobre-primario)!important;border:1px solid var(--color-primario);
+  border-radius:var(--radio-control);font:600 .9rem/1.25 var(--fuente-interfaz);text-decoration:none}
+.boton:hover{background:var(--color-primario-oscuro);border-color:var(--color-primario-oscuro)}
+.boton.secundario{background:transparent;color:var(--color-primario)!important}
+.boton.secundario:hover{background:var(--color-primario-claro)}
+
+.situacion{width:100%;border-collapse:collapse;font-family:var(--fuente-interfaz);font-size:.95rem}
+.situacion th,.situacion td{padding:.5rem .6rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--color-borde)}
+.situacion thead th{font-size:.8rem;font-weight:600;color:var(--color-texto-suave);background:var(--color-superficie-suave)}
+.situacion tbody th{width:4.6rem;font-weight:700;white-space:nowrap}
+.situacion td:nth-child(2){width:13.5rem}
+.situacion td:last-child{font-family:var(--fuente-texto);font-size:.95rem;line-height:1.45}
+.situacion tr.actual{outline:2px solid var(--color-primario);outline-offset:-2px}
+.estado{display:inline-block;padding:.1rem .55rem;border-radius:99px;font:600 .82rem/1.45 var(--fuente-interfaz);white-space:nowrap}
+.estado.e-aprobado{background:var(--fondo-aprobado);color:var(--color-aprobado)}
+.estado.e-off_label{background:var(--fondo-fuera);color:var(--color-fuera)}
+.estado.e-sin_beneficio{background:var(--fondo-sin-beneficio);color:var(--color-sin-beneficio)}
+.estado.e-sin_datos{background:var(--fondo-sin-datos);color:var(--color-sin-datos)}
+
+.ficha details,.estudio details{grid-column:1/-1;margin-top:.7rem}
+summary{cursor:pointer;color:var(--color-primario);font:700 .98rem var(--fuente-interfaz)}
+details dl{margin:.6rem 0 0;max-width:72ch}
+details dt{margin-top:.7rem;font:700 .92rem var(--fuente-interfaz)}
+details dd{margin:.15rem 0 0}
+details p{max-width:72ch}
+.referencias{margin-top:.8rem;font:.92rem var(--fuente-interfaz)}
+.referencias a{margin-right:1rem}
+
+/* ===================== Estudios ===================== */
+.estudio{padding:1.25rem 0;border-top:1px solid var(--color-borde)}
+.estudio:first-child{border-top:0;padding-top:.3rem}
+.estudio h3{margin:0;max-width:75ch;font:700 1.2rem/1.3 var(--fuente-texto)}
+.estudio .meta{margin:.25rem 0 .1rem;font:.9rem var(--fuente-interfaz);color:var(--color-texto-suave)}
+.etiquetas{display:flex;flex-wrap:wrap;gap:.35rem;margin:.55rem 0}
+.etiqueta{display:inline-block;padding:.05rem .6rem;border:1px solid var(--color-borde);border-radius:99px;background:var(--color-superficie-suave);font:.82rem/1.5 var(--fuente-interfaz);color:var(--color-texto-suave)}
+.etiqueta.tipo{background:var(--color-primario-claro);border-color:var(--color-primario);color:var(--color-primario-oscuro)}
+.nota-trad{font:.8rem var(--fuente-interfaz);color:var(--color-texto-suave);font-weight:400}
+
+.vacio{padding:2rem 0;text-align:center;color:var(--color-texto-suave)}
+.vacio button,.enlace{background:none;border:0;padding:0;color:var(--color-primario);text-decoration:underline;cursor:pointer;font:inherit}
+
+/* ===================== Pie ===================== */
+.pie{border-top:1px solid var(--color-borde);padding:1.6rem 0 3rem;font:.9rem/1.55 var(--fuente-interfaz);color:var(--color-texto-suave)}
+.pie h2{margin:0 0 .5rem;font:700 1.05rem var(--fuente-texto);color:var(--color-texto)}
+.pie p{max-width:80ch;margin:0 0 .7rem}
+.pie .reconocimiento{margin-top:1.1rem;padding-top:.9rem;border-top:1px dashed var(--color-borde)}
+
+/* ===================== Pantallas pequeñas ===================== */
+@media (max-width:860px){
+  .tipos{grid-template-columns:repeat(2,1fr)}
+  .tipos .tipo-btn:first-child{grid-column:1/-1}
+  .ficha{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  :root{--tamano-base:1.0625rem}
+  .cuerpo{padding:1rem .9rem 1.2rem}
+  .pestana{padding:.65rem .8rem .6rem;font-size:.93rem}
+  .pestana[aria-selected=true]{padding-top:calc(.65rem - 3px)}
+  .situacion thead{display:none}
+  .situacion,.situacion tbody,.situacion tr,.situacion th,.situacion td{display:block;width:auto!important}
+  .situacion tr{padding:.5rem 0;border-bottom:1px solid var(--color-borde)}
+  .situacion th,.situacion td{border:0;padding:.1rem 0}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .selector-tipo,.pestanas,.filtros,.idioma,.acciones{display:none}
+  .cuerpo{border:0;padding:0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .tipo-btn,.boton,.pestana{transition:background-color .12s ease,border-color .12s ease,color .12s ease}
+}

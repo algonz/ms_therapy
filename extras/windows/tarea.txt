@@ -1,0 +1,7 @@
+SIN PROBAR. Ejecutar en un símbolo del sistema con permisos de administrador.
+Ajustar las rutas de php.exe y del proyecto. Días 1 y 15 de cada mes a las 03:00:
+
+schtasks /Create /TN "EM actualizar" /SC MONTHLY /D 1,15 /ST 03:00 /TR "C:\php\php.exe -q C:\em-web\cron\actualizar.php"
+
+Comprobar:  schtasks /Query /TN "EM actualizar"
+Ejecutar ya: schtasks /Run /TN "EM actualizar"

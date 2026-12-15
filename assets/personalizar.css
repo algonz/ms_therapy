@@ -1,0 +1,50 @@
+/* =====================================================================
+   PERSONALIZACIÓN
+   Este archivo se carga DESPUÉS de estilo.css y está pensado para que
+   cada entidad ajuste el aspecto sin tocar el resto. Al actualizar la
+   herramienta, conserva este archivo y no se perderán tus cambios.
+
+   Para activar un ejemplo, borra las marcas de comentario que lo
+   encierran (la línea que empieza por barra-asterisco y la que termina
+   en asterisco-barra).
+   ===================================================================== */
+
+/* --- Ejemplo 1: colores de tu entidad ---------------------------------
+:root{
+  --color-primario:#4e60cd;
+  --color-primario-oscuro:#3a49a8;
+  --color-primario-claro:#e6e9fa;
+  --color-fondo:#f6f6fb;
+}
+*/
+
+/* --- Ejemplo 2: tipografía --------------------------------------------
+   Para usar una fuente propia, súbela al servidor y decláratela:
+@font-face{font-family:"MiFuente";src:url("MiFuente.woff2") format("woff2");font-display:swap}
+:root{
+  --fuente-texto:"MiFuente",Georgia,serif;
+  --fuente-interfaz:"MiFuente",system-ui,sans-serif;
+}
+*/
+
+/* --- Ejemplo 3: texto más grande y ancho más estrecho ------------------
+:root{ --tamano-base:1.25rem; --ancho-maximo:960px; }
+*/
+
+/* --- Ejemplo 4: esquinas rectas ----------------------------------------
+:root{ --radio-panel:2px; --radio-control:2px; }
+*/
+
+/* --- Ejemplo 5: desactivar el modo oscuro automático -------------------
+   (basta con fijar aquí los colores claros)
+:root{
+  color-scheme:light;
+  --color-fondo:#eef3f2; --color-superficie:#ffffff; --color-superficie-suave:#e4ecea;
+  --color-texto:#17303a; --color-texto-suave:#4a5f68; --color-borde:#c9d6d3;
+  --color-primario:#0b6e75; --color-primario-oscuro:#084f55; --color-primario-claro:#dcefee; --color-sobre-primario:#fff;
+  --color-aprobado:#17653a; --fondo-aprobado:#e0f2e7;
+  --color-fuera:#7d4e06; --fondo-fuera:#fbecc9;
+  --color-sin-beneficio:#9c2626; --fondo-sin-beneficio:#fadfdc;
+  --color-sin-datos:#4d5b64; --fondo-sin-datos:#e6ecee;
+}
+*/

@@ -1,0 +1,15 @@
+TERAPIAS Y ESTUDIOS EN ESCLEROSIS MÚLTIPLE
+==========================================
+Web estática (HTML/CSS/JS) + actualizador en PHP 8.x. Software gratuito, "tal cual".
+Los únicos costes posibles son los del alojamiento y los de un servicio de traducción, a cargo de quien lo instale.
+
+Instrucciones completas (todas las plataformas): docs/Dosier_instalacion.pdf
+
+Resumen rápido
+1. Sube la carpeta a tu servidor (cron/ NO debe ser accesible por web; incluye .htaccess para Apache).
+2. Edita cron/config.php: contacto_email y token_web (obligatorios); deepl_api_key (opcional).
+3. Prueba:  php -q cron/actualizar.php --forzar
+4. Programa la ejecución periódica (ver dosier).
+5. Personaliza: data/web.json (título, logo, pie) y assets/personalizar.css (colores, tipos de letra).
+
+El contenido médico está pendiente de revisión por un profesional sanitario.

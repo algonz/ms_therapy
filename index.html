@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terapias y estudios en esclerosis múltiple</title>
+<meta name="description" content="Información actualizada sobre tratamientos y estudios en esclerosis múltiple, clasificada por tipo de EM y con enlaces a las fuentes oficiales.">
+<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/personalizar.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltorio">
+    <div class="marca" id="marca" hidden></div>
+    <h1 id="titulo">Terapias y estudios en esclerosis múltiple</h1>
+    <p class="subtitulo" id="subtitulo">Información clasificada por tipo de EM, con enlaces a las fuentes oficiales.</p>
+    <p class="fecha" id="fecha-act"></p>
+  </div>
+</header>
+
+<main class="envoltorio" id="contenido">
+  <div class="aviso" role="note"><strong>Importante:</strong> esta web es informativa y no sustituye la opinión de tu neurólogo. No cambies ni suspendas ningún tratamiento sin consultarlo con tu equipo médico. <span id="aviso-rev"></span></div>
+
+  <section class="selector-tipo" aria-labelledby="sel-tipo-t">
+    <h2 id="sel-tipo-t">¿Qué tipo de EM?</h2>
+    <p class="ayuda">Tu elección filtra las tres secciones. Si no lo sabes, deja «Todos».</p>
+    <div class="tipos" id="tipos" role="group" aria-labelledby="sel-tipo-t"></div>
+  </section>
+
+  <div class="pestanas" role="tablist" aria-label="Secciones">
+    <button class="pestana" role="tab" id="t-med" aria-controls="p-med" aria-selected="true">Tratamiento de la enfermedad <span class="n" id="n-med"></span></button>
+    <button class="pestana" role="tab" id="t-sin" aria-controls="p-sin" aria-selected="false" tabindex="-1">Tratamiento de síntomas <span class="n" id="n-sin"></span></button>
+    <button class="pestana" role="tab" id="t-est" aria-controls="p-est" aria-selected="false" tabindex="-1">Estudios y ensayos <span class="n" id="n-est"></span></button>
+  </div>
+
+  <div class="cuerpo">
+    <section id="p-med" role="tabpanel" aria-labelledby="t-med">
+      <p class="intro">Medicamentos que actúan sobre la enfermedad: reducen los brotes y/o frenan la progresión.</p>
+      <div class="filtros">
+        <div><label for="m-estado">Situación en ese tipo de EM</label>
+          <select id="m-estado">
+            <option value="">Todas</option>
+            <option value="aprobado">Aprobado / indicado</option>
+            <option value="off_label">Uso fuera de indicación</option>
+            <option value="sin_beneficio">Sin beneficio demostrado</option>
+          </select></div>
+        <div><label for="m-f2">Categoría</label><select id="m-f2"></select></div>
+        <div><label for="m-q">Buscar</label><input type="search" id="m-q" placeholder="Nombre, marca, efecto…"></div>
+      </div>
+      <div class="barra"><span id="m-count" aria-live="polite"></span></div>
+      <div id="m-list"></div>
+    </section>
+
+    <section id="p-sin" role="tabpanel" aria-labelledby="t-sin" hidden>
+      <p class="intro">Medicamentos que alivian síntomas concretos de la EM, pero <strong>no modifican la evolución de la enfermedad</strong>. Pueden usarse en cualquier tipo de EM. Por ahora esta sección solo recoge los que tienen indicación específica en EM.</p>
+      <div class="filtros">
+        <div><label for="s-estado">Situación en ese tipo de EM</label>
+          <select id="s-estado">
+            <option value="">Todas</option>
+            <option value="aprobado">Aprobado / indicado</option>
+            <option value="off_label">Uso fuera de indicación</option>
+            <option value="sin_beneficio">Sin beneficio demostrado</option>
+          </select></div>
+        <div><label for="s-f2">Síntoma</label><select id="s-f2"></select></div>
+        <div><label for="s-q">Buscar</label><input type="search" id="s-q" placeholder="Nombre, marca, efecto…"></div>
+      </div>
+      <div class="barra"><span id="s-count" aria-live="polite"></span></div>
+      <div id="s-list"></div>
+    </section>
+
+    <section id="p-est" role="tabpanel" aria-labelledby="t-est" hidden>
+      <p class="intro">Publicaciones científicas y ensayos clínicos recientes. Se actualizan automáticamente y cada uno enlaza a su fuente original.</p>
+      <div class="filtros">
+        <div><label for="e-fuente">Tipo de estudio</label><select id="e-fuente"></select></div>
+        <div><label for="e-tema">Tema</label><select id="e-tema"></select></div>
+        <div><label for="e-farmaco">Fármaco</label><select id="e-farmaco"></select></div>
+        <div><label for="e-fase">Fase</label><select id="e-fase"></select></div>
+        <div><label for="e-estado">Estado del ensayo</label><select id="e-estado"></select></div>
+        <div><label for="e-anio">Año</label><select id="e-anio"></select></div>
+        <div><label for="e-q">Buscar</label><input type="search" id="e-q" placeholder="Palabra clave…"></div>
+      </div>
+      <div class="barra">
+        <span id="e-count" aria-live="polite"></span>
+        <span class="idioma" role="group" aria-label="Idioma de los textos">
+          <button id="l-es" aria-pressed="true">Castellano</button><button id="l-orig" aria-pressed="false">Idioma original</button>
+        </span>
+      </div>
+      <div id="e-list"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="envoltorio">
+    <h2>Fuentes y aviso</h2>
+    <p><strong>Fuentes.</strong> Estudios: <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a> (NCBI) y <a href="https://clinicaltrials.gov/" target="_blank" rel="noopener">ClinicalTrials.gov</a>, información cortesía de la U.S. National Library of Medicine. Medicamentos: fichas técnicas de la <a href="https://cima.aemps.es/" target="_blank" rel="noopener">AEMPS (CIMA)</a> y de la <a href="https://www.ema.europa.eu/" target="_blank" rel="noopener">EMA</a>, y ensayos clínicos publicados. Esta web no está avalada ni respaldada por la NLM, los NIH, la AEMPS ni la EMA.</p>
+    <p>Los títulos y resúmenes de los estudios pertenecen a sus autores y editoriales y se muestran con enlace a la fuente original. Las traducciones al castellano son automáticas y pueden contener errores; ante cualquier duda, consulta el texto original. Los datos se recopilan automáticamente de forma periódica y pueden no reflejar la última información de las fuentes.</p>
+    <p>Esta web es informativa: no ofrece asesoramiento médico ni promociona ningún medicamento o marca. La disponibilidad y las indicaciones de cada fármaco pueden variar según el país; consulta siempre la ficha técnica oficial y a tu neurólogo.</p>
+    <p id="pie-extra" hidden></p>
+    <p id="contacto" hidden></p>
+    <p class="reconocimiento" id="reconocimiento"><strong>Reconocimiento.</strong> Esta herramienta se ha desarrollado con la ayuda de <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a>, el asistente de inteligencia artificial de Anthropic. Como cualquier herramienta de IA, puede cometer errores, por lo que el contenido médico debe ser revisado por profesionales sanitarios.</p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+var MED=null, EST=null, FICHAS={fichas:{}}, WEB={}, LANG="es", TIPO="";
+var ABREV={CIS:"CIS",RR:"EMRR",SP:"EMSP",PP:"EMPP"};
+var NOMBRE_ESTADO={aprobado:"Aprobado / indicado",off_label:"Uso fuera de indicación",sin_beneficio:"Sin beneficio demostrado",sin_datos:"Sin datos / no indicado"};
+var SIMBOLO={aprobado:"✓",off_label:"!",sin_beneficio:"✕",sin_datos:"–"};
+var NOMBRE_FUENTE={pubmed:"Publicación científica",ctgov:"Ensayo clínico"};
+var NOMBRE_ESTADO_ENSAYO={RECRUITING:"Reclutando",NOT_YET_RECRUITING:"Aún no recluta",ACTIVE_NOT_RECRUITING:"En curso (sin reclutar)",ENROLLING_BY_INVITATION:"Por invitación",COMPLETED:"Finalizado",TERMINATED:"Terminado antes de tiempo",SUSPENDED:"Suspendido",WITHDRAWN:"Retirado",UNKNOWN:"Desconocido"};
+var NOMBRE_TEMA={tratamiento:"Tratamiento modificador",remielinizacion:"Remielinización y neuroprotección",btk:"Inhibidores de BTK",celulas_madre:"Células madre / trasplante",rehabilitacion:"Rehabilitación y ejercicio",sintomas:"Síntomas (fatiga, espasticidad, dolor…)",biomarcadores:"Biomarcadores y diagnóstico",embarazo:"Embarazo y salud reproductiva",pediatrica:"EM pediátrica",vitamina_d_dieta:"Dieta, vitamina D y estilo de vida",vacunas_infecciones:"Vacunas e infecciones",seguridad:"Seguridad y efectos adversos",otros:"Otros"};
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+function $(id){return document.getElementById(id)}
+function safeUrl(u){return /^https:\/\//.test(String(u||""))?u:"#"}
+function plural(n,s,p){return n+" "+(n===1?s:p)}
+function opts(sel,pairs,first){sel.innerHTML="";var o=document.createElement("option");o.value="";o.textContent=first;sel.appendChild(o);pairs.forEach(function(p){var x=document.createElement("option");x.value=p[0];x.textContent=p[1];sel.appendChild(x)})}
+function uniq(a){return a.filter(function(v,i){return v!==""&&v!=null&&a.indexOf(v)===i})}
+function fetchJSON(u){return fetch(u+"?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
+
+Promise.all([
+  fetchJSON("data/medicamentos.json"),
+  fetchJSON("data/estudios.json").catch(function(){return {estudios:[]}}),
+  fetchJSON("data/fichas.json").catch(function(){return {fichas:{}}}),
+  fetchJSON("data/web.json").catch(function(){return {}})
+]).then(function(r){
+  MED=r[0];EST=r[1];FICHAS=r[2]||{fichas:{}};WEB=r[3]||{};init();
+}).catch(function(){$("m-list").innerHTML='<p class="vacio">No se pudieron cargar los datos. Recarga la página; si el problema continúa, avisa a quien mantiene la web.</p>'});
+
+/* ---- Textos propios de cada entidad (data/web.json) ---- */
+function aplicarWeb(){
+  var w=WEB||{};
+  if(w.titulo){$("titulo").textContent=w.titulo;document.title=w.titulo+(w.organizacion?" · "+w.organizacion:"")}
+  if(w.subtitulo)$("subtitulo").textContent=w.subtitulo;
+  var logo=/^(https:\/\/|assets\/)/.test(w.logo||"")?w.logo:"";
+  if(logo||w.organizacion){
+    var inner=(logo?'<img src="'+esc(logo)+'" alt="'+esc(w.organizacion||"Logotipo")+'">':'')+(w.organizacion?'<span>'+esc(w.organizacion)+'</span>':'');
+    $("marca").innerHTML=/^https:\/\//.test(w.organizacion_url||"")?'<a href="'+esc(w.organizacion_url)+'" target="_blank" rel="noopener">'+inner+'</a>':inner;
+    $("marca").hidden=false;
+  }
+  if(w.pie_extra){$("pie-extra").textContent=w.pie_extra;$("pie-extra").hidden=false}
+  if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(w.contacto_email||"")){$("contacto").innerHTML='Contacto: <a href="mailto:'+esc(w.contacto_email)+'">'+esc(w.contacto_email)+'</a>';$("contacto").hidden=false}
+  if(w.mostrar_reconocimiento_claude===false)$("reconocimiento").hidden=true;
+}
+
+function init(){
+  aplicarWeb();
+  var f=EST.actualizado||MED.actualizado;
+  $("fecha-act").textContent=f?"Última actualización: "+f:"";
+  if(!MED.revision_medica)$("aviso-rev").textContent="Las fichas de tratamientos están pendientes de revisión médica.";
+  // selector global del tipo de EM
+  var bts='<button type="button" class="tipo-btn" data-tipo="" aria-pressed="true"><span class="sigla">Todos</span><span class="nombre">Sin filtrar por tipo</span></button>';
+  Object.keys(MED.tipos_em).forEach(function(k){
+    var nombre=MED.tipos_em[k].replace(/\s*\(.*\)\s*$/,"");
+    bts+='<button type="button" class="tipo-btn" data-tipo="'+esc(k)+'" aria-pressed="false"><span class="sigla">'+esc(ABREV[k]||k)+'</span><span class="nombre">'+esc(nombre)+'</span></button>';
+  });
+  $("tipos").innerHTML=bts;
+  $("tipos").addEventListener("click",function(ev){var b=ev.target.closest(".tipo-btn");if(b)setTipo(b.getAttribute("data-tipo"))});
+  // medicamentos
+  var mod=MED.medicamentos.filter(function(m){return (m.grupo||"modificador")==="modificador"});
+  opts($("m-f2"),uniq(mod.map(function(m){return m.categoria})).sort().map(function(c){return [c,c]}),"Todas");
+  ["m-estado","m-f2"].forEach(function(i){$(i).addEventListener("change",renderMed)});
+  $("m-q").addEventListener("input",renderMed);
+  var SINT=MED.sintomas_em||{};
+  var sinm=MED.medicamentos.filter(function(m){return m.grupo==="sintomatico"});
+  opts($("s-f2"),uniq([].concat.apply([],sinm.map(function(m){return m.sintomas||[]}))).map(function(k){return [k,SINT[k]||k]}),"Todos");
+  ["s-estado","s-f2"].forEach(function(i){$(i).addEventListener("change",renderMed)});
+  $("s-q").addEventListener("input",renderMed);
+  // estudios
+  var E=EST.estudios||[];
+  opts($("e-fuente"),Object.keys(NOMBRE_FUENTE).map(function(k){return [k,NOMBRE_FUENTE[k]]}),"Todos");
+  opts($("e-tema"),Object.keys(NOMBRE_TEMA).map(function(k){return [k,NOMBRE_TEMA[k]]}),"Todos");
+  opts($("e-farmaco"),MED.medicamentos.map(function(m){return [m.id,m.nombre]}),"Todos");
+  opts($("e-fase"),uniq(E.map(function(e){return e.fase})).sort().map(function(f){return [f,f]}),"Todas");
+  opts($("e-estado"),Object.keys(NOMBRE_ESTADO_ENSAYO).map(function(k){return [k,NOMBRE_ESTADO_ENSAYO[k]]}),"Todos");
+  opts($("e-anio"),uniq(E.map(function(e){return e.anio})).sort().reverse().map(function(a){return [a,a]}),"Todos");
+  ["e-fuente","e-tema","e-farmaco","e-fase","e-estado","e-anio"].forEach(function(i){$(i).addEventListener("change",renderEst)});
+  $("e-q").addEventListener("input",renderEst);
+  $("l-es").onclick=function(){setLang("es")};$("l-orig").onclick=function(){setLang("orig")};
+  // pestañas (con flechas de teclado)
+  ["med","sin","est"].forEach(function(k){$("t-"+k).onclick=function(){tab(k)}});
+  document.querySelector(".pestanas").addEventListener("keydown",function(ev){
+    var ks=["med","sin","est"],cur=ks.filter(function(k){return $("t-"+k).getAttribute("aria-selected")==="true"})[0],i=ks.indexOf(cur);
+    if(ev.key==="ArrowRight")i=(i+1)%3;else if(ev.key==="ArrowLeft")i=(i+2)%3;else if(ev.key==="Home")i=0;else if(ev.key==="End")i=2;else return;
+    ev.preventDefault();tab(ks[i]);$("t-"+ks[i]).focus();
+  });
+  document.addEventListener("click",function(ev){var b=ev.target.closest("[data-reset]");if(b)reiniciar(b.getAttribute("data-reset"))});
+  renderMed();renderEst();
+}
+function setTipo(t){
+  TIPO=t||"";
+  Array.prototype.forEach.call(document.querySelectorAll(".tipo-btn"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-tipo")===TIPO)});
+  renderMed();renderEst();
+}
+function setLang(l){LANG=l;$("l-es").setAttribute("aria-pressed",l==="es");$("l-orig").setAttribute("aria-pressed",l==="orig");renderEst()}
+function tab(t){["med","sin","est"].forEach(function(k){
+  var on=(k===t);$("p-"+k).hidden=!on;$("t-"+k).setAttribute("aria-selected",on);$("t-"+k).tabIndex=on?0:-1})}
+function reiniciar(p){
+  var ids={m:["m-estado","m-f2","m-q"],s:["s-estado","s-f2","s-q"],e:["e-fuente","e-tema","e-farmaco","e-fase","e-estado","e-anio","e-q"]}[p]||[];
+  ids.forEach(function(i){$(i).value=""});
+  setTipo("");
+}
+
+/* ---- Fichas oficiales: AEMPS/CIMA (enlace directo si está resuelto) y EMA (EPAR) ---- */
+function fichasMed(m){
+  var out=[],f=(FICHAS.fichas||{})[m.id],cima=(f&&f.url)||m.cima_ft;
+  if(cima)out.push(["Ficha técnica oficial (AEMPS)",cima,false]);
+  (m.ema||[]).forEach(function(e){out.push(["Ficha oficial EMA: "+e.n,"https://www.ema.europa.eu/es/medicines/human/EPAR/"+e.s,false])});
+  if(!cima)out.push(["Buscar la ficha técnica en CIMA","https://cima.aemps.es/cima/publico/lista.html?practiv1="+encodeURIComponent(m.busqueda),true]);
+  return out;
+}
+function enlacesMed(m){
+  var q=encodeURIComponent(m.busqueda);
+  return [
+    ["Estudios publicados en PubMed","https://pubmed.ncbi.nlm.nih.gov/?term="+q+"+AND+%22multiple+sclerosis%22"],
+    ["Ensayos en ClinicalTrials.gov","https://clinicaltrials.gov/search?cond=Multiple%20Sclerosis&intr="+q]
+  ];
+}
+function vacio(p){return '<p class="vacio">Ningún resultado con estos filtros. <button type="button" data-reset="'+p+'">Quitar los filtros</button></p>'}
+
+function renderMed(){renderGrupo("m");renderGrupo("s")}
+function renderGrupo(p){
+  var grupo=(p==="m")?"modificador":"sintomatico";
+  var est=$(p+"-estado").value,f2=$(p+"-f2").value,q=norm($(p+"-q").value);
+  var list=MED.medicamentos.filter(function(m){
+    if((m.grupo||"modificador")!==grupo)return false;
+    if(f2){if(p==="m"){if(m.categoria!==f2)return false}else if((m.sintomas||[]).indexOf(f2)<0)return false}
+    if(TIPO){var t=m.tipos[TIPO];if(!t)return false;if(est&&t.e!==est)return false;}
+    else if(est){var ok=Object.keys(m.tipos).some(function(k){return m.tipos[k].e===est});if(!ok)return false}
+    if(q){var hay=norm([m.nombre,m.comerciales,m.categoria,m.eficacia,m.efectos_adversos,m.precauciones].join(" "));if(hay.indexOf(q)<0)return false}
+    return true;
+  });
+  $("n-"+(p==="m"?"med":"sin")).textContent="("+list.length+")";
+  $(p+"-count").textContent=plural(list.length,"tratamiento","tratamientos");
+  if(!list.length){$(p+"-list").innerHTML=vacio(p);return}
+  var SINT=MED.sintomas_em||{};
+  $(p+"-list").innerHTML=list.map(function(m){
+    var filas=Object.keys(MED.tipos_em).map(function(k){
+      var t=m.tipos[k],e=t?t.e:"sin_datos",n=t?t.n:"Sin información específica.";
+      return '<tr'+(TIPO===k?' class="actual"':'')+'><th scope="row" title="'+esc(MED.tipos_em[k])+'">'+esc(ABREV[k]||k)+'</th><td><span class="estado e-'+e+'"><span aria-hidden="true">'+SIMBOLO[e]+'</span> '+esc(NOMBRE_ESTADO[e])+'</span></td><td>'+esc(n)+'</td></tr>';
+    }).join("");
+    var acciones=fichasMed(m).map(function(r){return '<a class="boton'+(r[2]?' secundario':'')+'" href="'+esc(safeUrl(r[1]))+'" target="_blank" rel="noopener">'+esc(r[0])+'</a>'}).join("");
+    var refs=enlacesMed(m).map(function(r){return '<a href="'+esc(r[1])+'" target="_blank" rel="noopener">'+esc(r[0])+'</a>'}).join("");
+    var datos='<p class="dato"><b>Categoría:</b> '+esc(m.categoria)+'</p><p class="dato"><b>Administración:</b> '+esc(m.via)+'</p>';
+    if(grupo==="sintomatico")datos+='<p class="dato"><b>Alivia:</b> '+esc((m.sintomas||[]).map(function(k){return SINT[k]||k}).join(", "))+'. No modifica la evolución de la enfermedad.</p>';
+    else datos+='<p class="dato"><b>Eficacia sobre la enfermedad:</b> '+esc(m.eficiencia_nivel)+'</p>';
+    return '<article class="ficha"><div class="ficha-cab"><h3>'+esc(m.nombre)+'</h3><p class="marcas">'+esc(m.comerciales)+'</p>'+datos+'<div class="acciones">'+acciones+'</div></div>'+
+      '<table class="situacion"><caption class="solo-lectura">Situación de '+esc(m.nombre)+' según el tipo de EM</caption><thead><tr><th scope="col">Tipo de EM</th><th scope="col">Situación</th><th scope="col">Detalle</th></tr></thead><tbody>'+filas+'</tbody></table>'+
+      '<details><summary>Eficacia, efectos adversos y precauciones</summary><dl>'+
+      '<dt>Eficacia</dt><dd>'+esc(m.eficacia)+'</dd>'+
+      '<dt>Efectos adversos y complicaciones</dt><dd>'+esc(m.efectos_adversos)+'</dd>'+
+      '<dt>Precauciones y seguimiento</dt><dd>'+esc(m.precauciones)+'</dd></dl>'+
+      '<p class="referencias"><strong>Más referencias:</strong> '+refs+'</p></details></article>';
+  }).join("");
+}
+
+function renderEst(){
+  var E=EST.estudios||[];
+  var fu=$("e-fuente").value,tema=$("e-tema").value,fa=$("e-farmaco").value,fase=$("e-fase").value,es=$("e-estado").value,an=$("e-anio").value,q=norm($("e-q").value);
+  var list=E.filter(function(e){
+    if(TIPO&&(e.tipo_em||[]).indexOf(TIPO)<0)return false;
+    if(fu&&e.fuente!==fu)return false;
+    if(tema&&(e.tema||[]).indexOf(tema)<0)return false;
+    if(fa&&(e.farmacos||[]).indexOf(fa)<0)return false;
+    if(fase&&e.fase!==fase)return false;
+    if(es&&e.estado!==es)return false;
+    if(an&&String(e.anio)!==an)return false;
+    if(q){var hay=norm([e.titulo_orig,e.titulo_es,e.resumen_orig,e.resumen_es].join(" "));if(hay.indexOf(q)<0)return false}
+    return true;
+  }).sort(function(a,b){return String(b.fecha||"").localeCompare(String(a.fecha||""))});
+  $("n-est").textContent="("+list.length+")";
+  $("e-count").textContent=plural(list.length,"resultado","resultados")+(list.length>200?" (se muestran los 200 más recientes)":"");
+  if(!E.length){$("e-list").innerHTML='<p class="vacio">Todavía no hay estudios cargados. Se incorporarán automáticamente cuando se ejecute la primera actualización.</p>';return}
+  if(!list.length){$("e-list").innerHTML=vacio("e");return}
+  $("e-list").innerHTML=list.slice(0,200).map(function(e){
+    var usaEs=LANG==="es"&&e.titulo_es;
+    var titulo=usaEs?e.titulo_es:e.titulo_orig;
+    var resumen=(LANG==="es"&&e.resumen_es)?e.resumen_es:e.resumen_orig;
+    var sinTrad=(LANG==="es"&&!e.titulo_es);
+    var tags=[];
+    tags.push('<span class="etiqueta">'+esc(NOMBRE_FUENTE[e.fuente]||e.fuente)+'</span>');
+    (e.tipo_em||[]).forEach(function(t){tags.push('<span class="etiqueta tipo">'+esc(ABREV[t]||t)+'</span>')});
+    (e.tema||[]).forEach(function(t){tags.push('<span class="etiqueta">'+esc(NOMBRE_TEMA[t]||t)+'</span>')});
+    if(e.fase)tags.push('<span class="etiqueta">'+esc(e.fase)+'</span>');
+    if(e.estado)tags.push('<span class="etiqueta">'+esc(NOMBRE_ESTADO_ENSAYO[e.estado]||e.estado)+'</span>');
+    var meta=[e.revista,e.fecha].filter(Boolean).join(", ");
+    var trad=sinTrad?' <a class="nota-trad" target="_blank" rel="noopener" href="https://translate.google.com/?sl=auto&tl=es&op=translate&text='+encodeURIComponent((e.titulo_orig||"").slice(0,500))+'">Traducir el título</a>':(usaEs?' <span class="nota-trad">(traducción automática)</span>':'');
+    var resOrigEnEs=(LANG==="es"&&!e.resumen_es&&e.resumen_orig);
+    var res=resumen?'<details><summary>Resumen'+(resOrigEnEs?' (aún en idioma original)':(LANG==="es"&&e.resumen_es?' (traducción automática)':''))+'</summary><p>'+esc(resumen)+'</p>'+(resOrigEnEs?'<p><a target="_blank" rel="noopener" href="https://translate.google.com/?sl=auto&tl=es&op=translate&text='+encodeURIComponent(resumen.slice(0,1500))+'">Traducir este resumen al castellano</a></p>':'')+'</details>':'';
+    var id=String(e.id||"").split(":")[1]||"";
+    var botones=[];
+    if(e.fuente==="pubmed")botones.push(['Ver en PubMed (PMID '+id+')',e.url,false]);
+    else if(e.fuente==="ctgov")botones.push(['Ver en ClinicalTrials.gov ('+id+')',e.url,false]);
+    else botones.push(['Ver la fuente original',e.url,false]);
+    if(e.pmc)botones.push(['Texto completo gratuito (PMC)','https://pmc.ncbi.nlm.nih.gov/articles/'+encodeURIComponent(e.pmc)+'/',true]);
+    if(e.doi)botones.push(['Artículo en la web de la revista (DOI)','https://doi.org/'+e.doi,true]);
+    var bhtml=botones.map(function(r){return '<a class="boton'+(r[2]?' secundario':'')+'" href="'+esc(safeUrl(r[1]))+'" target="_blank" rel="noopener">'+esc(r[0])+'</a>'}).join("");
+    return '<article class="estudio"><h3>'+esc(titulo)+trad+'</h3><p class="meta">'+esc(meta)+'</p><div class="etiquetas">'+tags.join("")+'</div>'+res+'<div class="acciones">'+bhtml+'</div></article>';
+  }).join("");
+}
+</script>
+</body>
+</html>
