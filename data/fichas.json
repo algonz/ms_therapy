@@ -1,0 +1,81 @@
+{
+    "actualizado": "2026-12-15",
+    "fichas": {
+        "interferon-beta-1a": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/97033005/FT_97033005.html",
+            "nombre": "AVONEX 30 microgramos/0,5 ml SOLUCION INYECTABLE EN PLUMA PRECARGADA"
+        },
+        "interferon-beta-1b": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/95003005/FT_95003005.html",
+            "nombre": "BETAFERON 250 microgramos/ml, POLVO Y DISOLVENTE PARA SOLUCION INYECTABLE"
+        },
+        "peginterferon-beta-1a": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/114934003/FT_114934003.html",
+            "nombre": "Plegridy 125 microgramos SOLUCION INYECTABLE EN JERINGA PRECARGADA SC"
+        },
+        "acetato-glatiramero": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/79515/FT_79515.html",
+            "nombre": "COPAXONE 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA"
+        },
+        "dimetilfumarato": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/113837001/FT_113837001.html",
+            "nombre": "TECFIDERA 120 MG CAPSULAS DURAS GASTRORRESISTENTES"
+        },
+        "diroximel-fumarato": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1211585001/FT_1211585001.html",
+            "nombre": "VUMERITY 231 MG CAPSULAS DURAS GASTRORRESISTENTES"
+        },
+        "fingolimod": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/11677005/FT_11677005.html",
+            "nombre": "GILENYA 0,5 mg CAPSULAS DURAS"
+        },
+        "siponimod": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1191414001/FT_1191414001.html",
+            "nombre": "MAYZENT 0,25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA"
+        },
+        "ozanimod": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1201442001/FT_1201442001.html",
+            "nombre": "ZEPOSIA 0,23 MG/0,46 MG CAPSULAS DURAS"
+        },
+        "ponesimod": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1211550001/FT_1211550001.html",
+            "nombre": "PONVORY 2, 3, 4, 5, 6, 7, 8, 9 y 10 mg COMPRIMIDOS RECUBIERTOS CON PELICULA"
+        },
+        "cladribina-oral": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1171212001/FT_1171212001.html",
+            "nombre": "MAVENCLAD 10 MG COMPRIMIDOS"
+        },
+        "natalizumab": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/106346002/FT_106346002.html",
+            "nombre": "TYSABRI 150 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA"
+        },
+        "ocrelizumab": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1171231001/FT_1171231001.html",
+            "nombre": "OCREVUS 300 MG CONCENTRADO PARA SOLUCION PARA PERFUSION"
+        },
+        "ofatumumab": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/121532003/FT_121532003.html",
+            "nombre": "KESIMPTA 20 mg SOLUCION INYECTABLE EN PLUMA PRECARGADA"
+        },
+        "ublituximab": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/1231730001/FT_1231730001.html",
+            "nombre": "BRIUMVI 150 MG CONCENTRADO PARA SOLUCION PARA PERFUSION"
+        },
+        "rituximab": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/98067001/FT_98067001.html",
+            "nombre": "MABTHERA 100 MG CONCENTRADO PARA SOLUCION PARA PERFUSION"
+        },
+        "alemtuzumab": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/112869001/FT_112869001.html",
+            "nombre": "LEMTRADA 12 MG CONCENTRADO PARA SOLUCION PARA PERFUSION"
+        },
+        "fampridina": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/11699004/FT_11699004.html",
+            "nombre": "FAMPYRA 10 MG COMPRIMIDOS DE LIBERACION PROLONGADA"
+        },
+        "nabiximoles": {
+            "url": "https://cima.aemps.es/cima/dochtml/ft/72544/FT_72544.html",
+            "nombre": "SATIVEX 2,7 MG/2,5 MG SOLUCION PARA PULVERIZACION BUCAL"
+        }
+    }
+}
