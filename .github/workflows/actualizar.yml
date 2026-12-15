@@ -1,0 +1,53 @@
+# SIN PROBAR. Copiar a .github/workflows/actualizar.yml en tu repositorio.
+# Ejecuta el actualizador el días 1 y 15 de cada mes, guarda los datos en el repositorio
+# y publica SOLO index.html, assets/ y data/ en GitHub Pages (nunca la carpeta cron/).
+# Ajustes del repositorio: Settings > Pages > Source = "GitHub Actions";
+# Settings > Secrets and variables > Actions: EM_DEEPL_API_KEY (opcional), EM_CONTACTO_EMAIL (obligatorio, correo de contacto para PubMed).
+# Aviso: GitHub desactiva los workflows programados tras 60 días sin actividad en el repositorio.
+name: Actualizar datos y publicar
+on:
+  schedule:
+    - cron: "0 3 1,15 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: curl, mbstring, simplexml
+      - name: Ejecutar actualizador
+        env:
+          EM_DEEPL_API_KEY: ${{ secrets.EM_DEEPL_API_KEY }}
+          EM_CONTACTO_EMAIL: ${{ secrets.EM_CONTACTO_EMAIL }}
+        run: php -q cron/actualizar.php
+      - name: Guardar datos en el repositorio
+        run: |
+          git config user.name "actualizador"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ cron/estado.json || true
+          git diff --cached --quiet || git commit -m "Actualización automática de datos"
+          git push
+      - name: Preparar sitio (sin cron/)
+        run: |
+          mkdir _site
+          cp -r index.html assets data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  publicar:
+    needs: actualizar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
